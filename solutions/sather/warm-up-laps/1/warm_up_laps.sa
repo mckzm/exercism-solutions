@@ -1,0 +1,30 @@
+class WARM_UP_LAPS is
+   distance_run(laps : INT) : INT is
+      distance ::= 0;
+      left ::= laps;
+      loop
+         until!(left = 0);
+         distance := distance + 100 + 10 * (laps - left);
+         left := left - 1;
+      end;
+      return distance;
+   end;
+
+   laps_to_reach(metres : INT) : INT is
+      laps ::= 0;
+      loop
+         until!(metres - distance_run(laps) <= 0);
+         laps := laps + 1;
+      end;
+      return laps;
+   end;
+
+   first_long_lap(metres : INT) : INT is
+      laps ::= 1;
+      loop
+         until!(100 + 10 * (laps - 1) > metres);
+         laps := laps + 1;
+      end;
+      return laps;
+   end;
+end; -- class WARM_UP_LAPS

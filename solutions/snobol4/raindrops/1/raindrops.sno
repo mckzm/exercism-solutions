@@ -1,0 +1,16 @@
+* INTEGER data from INPUT.NUMBER
+* Output to RESULT as STRING
+
+  define('raindrops(n)out') :(run)
+  
+raindrops  out = ''
+           out = eq(remdr(n, 3), 0) out "Pling"
+           out = eq(remdr(n, 5), 0) out "Plang"
+           out = eq(remdr(n, 7), 0) out "Plong"
+    raindrops = ident(out) n :s(return)
+    raindrops = out :(return)
+
+run
+   result = raindrops(input.number)
+
+end

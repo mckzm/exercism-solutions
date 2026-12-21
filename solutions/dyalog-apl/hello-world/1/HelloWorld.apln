@@ -1,0 +1,12 @@
+:Namespace HelloWorld
+
+    HelloWorld←{
+        ⍝ Normally, you'd just assign a value to `HelloWorld`.
+        ⍝ However, on Exercism, every solution is a function.
+        ⍝ HelloWorld is thus defined as a monadic function 
+        ⍝ which argument you can safely ignore.
+        ⍝ Return the greeting.
+        'Hello, World!'
+    }
+
+:EndNamespace
